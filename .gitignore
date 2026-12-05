@@ -1,0 +1,8 @@
+# 构建产物与本地文件
+dist/
+.zwork/
+node_modules/
+*.log
+
+# 部署包（体积大，需要时本地重新打包）
+deploy/wzq.tgz

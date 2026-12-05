@@ -1,0 +1,15 @@
+{
+  "name": "wzq-3d",
+  "version": "1.0.0",
+  "description": "弈 · 3D 五子棋 — 局域网/云端双人对战（零依赖，仅需 Node.js）",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node server/main.js",
+    "test": "node test/protocol.mjs",
+    "build:exe": "node tools/build-exe.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
